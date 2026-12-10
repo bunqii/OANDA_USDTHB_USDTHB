@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_USDTHB_USDTHB_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_USDTHB_USDTHB_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 6701,
+  "row_count": 7949,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 20
   },
   "last_candle": {
-    "time": 1796817660,
-    "Time": "2026-12-09T12:01:00.000000000Z",
-    "open": 33.906,
-    "high": 33.907,
-    "low": 33.904,
-    "close": 33.904,
-    "volume": 8
+    "time": 1796914800,
+    "Time": "2026-12-10T15:00:00.000000000Z",
+    "open": 33.972,
+    "high": 33.982,
+    "low": 33.972,
+    "close": 33.979,
+    "volume": 49
   },
   "csv_file": "OANDA_USDTHB_USDTHB_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 6701,
+  "csv_row_count": 7949,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 20
   },
   "csv_last_candle": {
-    "time": 1796817660,
-    "Time": "2026-12-09T12:01:00.000000000Z",
-    "open": 33.906,
-    "high": 33.907,
-    "low": 33.904,
-    "close": 33.904,
-    "volume": 8
+    "time": 1796914800,
+    "Time": "2026-12-10T15:00:00.000000000Z",
+    "open": 33.972,
+    "high": 33.982,
+    "low": 33.972,
+    "close": 33.979,
+    "volume": 49
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-09T12:02:38.000000000Z",
-  "generated_at": "2026-12-09T12:02:38.000000000Z",
+  "verified_at": "2026-12-10T15:01:22.000000000Z",
+  "generated_at": "2026-12-10T15:01:22.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-08T11:36:00Z",
-        "to": "2026-12-09T12:02:00Z",
+        "from": "2026-12-09T11:56:00Z",
+        "to": "2026-12-10T15:01:00Z",
         "code": 200,
         "msg": "OK"
       }
